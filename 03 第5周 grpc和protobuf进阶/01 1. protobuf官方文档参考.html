@@ -1,0 +1,616 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Title</title><style>body,div,dl,dt,dd,ul,ol,li,h1,h2,h3,h4,h5,h6,pre,code,form,fieldset,legend,input,button,textarea,p,blockquote,th,td{}fieldset,img{border:0;}:focus{outline:0;}address,caption,cite,code,dfn,th,var,optgroup{}strong{font-weight:normal;}em{font-style:normal;}h1,h2,h3,h4,h5,h6{}abbr,acronym{border:0;font-variant:normal;}code,kbd,samp,tt{}input,button,textarea,select{border:none;}body{background:#fff;color:#5e5e5e;font:14px/2em "PingFang SC","微软雅黑","Microsoft YaHei","Helvetica","Helvetica Neue","Tahoma","Arial","sans-serif";}ol,ul{list-style:none;}table{border-collapse:collapse;border-spacing:0;}caption,th,td{text-align:left;}sup,sub{font-size:100%;vertical-align:baseline;}:link,:visited,ins{text-decoration:none;}blockquote,q{}blockquote:before,blockquote:after,q:before,q:after{content:"";content:none;}input,textarea{outline:none;}html{font-family:sans-serif;-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%;}[hidden],template{display:none;}a{}a:focus,a:active,a:hover{outline:0;-moz-outline:none;}button,input,optgroup,select,textarea{color:inherit;font:inherit;margin:0;}button{overflow:visible;}button,select{text-transform:none;}button,html input[type="button"],input[type="reset"],input[type="submit"]{-webkit-appearance:button;cursor:pointer;}button[disabled],html input[disabled]{cursor:default;}button::-moz-focus-inner,input::-moz-focus-inner{border:0;padding:0;}input{line-height:normal;}input[type="checkbox"],input[type="radio"]{box-sizing:border-box;padding:0;}textarea{overflow:auto;}table{border-collapse:collapse;border-spacing:0;}pre{margin:16px 0;}                body{margin:0;background-color:#f3f5f6!important}.article-con{min-height:100vh;width:100%;max-width:1200px;box-sizing:border-box;margin:0 auto;position:relative;padding:16px 16px 0;display:-webkit-box;display:flex;-webkit-box-orient:horizontal;-webkit-box-direction:normal;flex-direction:row;-webkit-box-align:center;align-items:center;-webkit-box-pack:center;justify-content:center;-webkit-box-align:start;align-items:flex-start;-webkit-box-pack:justify;justify-content:space-between}.article-con .article{width:100%}.article-con .article .content-box{width:100%;padding:24px 20px;box-sizing:border-box;background:#fff;box-shadow:0 4px 8px 0 rgba(28,31,33,.08)}.article-con .article .content-box .content{position:relative;margin-bottom:42px}.article-con .article .content-box .content .text-item,.article-con .article .content-box .content .text-item .cl-preview-section{font-family:Open Sans,Helvetica Neue,Helvetica,Arial,STHeiti,Microsoft Yahei,sans-serif;font-size:16px;line-height:32px;color:#1c1f21;word-wrap:break-word}.article-con .article .content-box .content .text-item .cl-preview-section{background-color:#fff}.article-con .article .content-box .content .text-item .cl-preview-section:first-child h2{border:0}.article-con .article .content-box .content .text-item img{display:block}.article-con .article .content-box .content .text-item ol,.article-con .article .content-box .content .text-item ul{padding-left:40px}.article-con .article .content-box .content .text-item ol li,.article-con .article .content-box .content .text-item ul li{text-indent:0}.article-con .article .content-box .content .text-item address,.article-con .article .content-box .content .text-item cite,.article-con .article .content-box .content .text-item dfn,.article-con .article .content-box .content .text-item em,.article-con .article .content-box .content .text-item i,.article-con .article .content-box .content .text-item var{font-style:italic!important}.article-con .article .content-box .content .text-item b,.article-con .article .content-box .content .text-item strong{font-style:inherit!important;font-weight:700!important}.article-con .article .content-box .content .text-item a:link,.article-con .article .content-box .content .text-item a:visited{color:#08c}.article-con .article .content-box .content .text-item table{width:100%;border-radius:8px;overflow:hidden}.article-con .article .content-box .content .text-item table td,.article-con .article .content-box .content .text-item table th{padding:6px 12px!important;word-break:normal}.article-con .article .content-box .content .text-item table th{border:0;background:#d3d6d9}.article-con .article .content-box .content .text-item table td{border:0;border-bottom:1px solid #d9dde1!important;background:#f8fafc}.article-con .article .content-box .content .text-item table tr:last-child td{border-bottom:0!important}.article-con .article .content-box .content .text-item code{font-size:90%;color:#4c76c9;background-color:rgba(220,240,255,.3)!important;border-radius:2px;padding:2px 4px;border-radius:3px}.article-con .article .content-box .content .text-item pre{padding:0!important;line-height:1.67;background-color:#faf8f5}.article-con .article .content-box .content .text-item pre>code{background-color:#faf8f5!important;display:block;padding:10px!important;-webkit-text-size-adjust:none;overflow-x:auto;white-space:pre;font-size:1em;line-height:1.5}.article-con .article .content-box .content .text-item .toc ul{list-style-type:none;padding-left:20px}.article-con .article .content-box .content .text-item p{line-height:28px;margin:16px 0!important;color:#494949;overflow-x:auto;text-align:justify}.article-con .article .content-box .content .text-item p img{cursor:pointer;display:block;margin:10px auto 14px;max-width:calc(100% - 8px)!important;-webkit-transform:none!important;transform:none!important}.article-con .article .content-box .content .text-item strong{margin-top:2px}.article-con .article .content-box .content .text-item img{margin:24px auto;max-width:calc(100% - 8px)!important;box-shadow:0 4px 8px 0 rgba(0,0,0,.1)}.article-con .article .content-box .content .text-item img.lazyload{width:100%;height:240px}.article-con .article .content-box .content .text-item code{text-indent:0;word-break:break-all;line-height:24px!important}.article-con .article .content-box .content .text-item .video-play-box,.article-con .article .content-box .content .text-item blockquote,.article-con .article .content-box .content .text-item ol,.article-con .article .content-box .content .text-item ul{margin:24px 0!important}.article-con .article .content-box .content .text-item code[class*=language-],.article-con .article .content-box .content .text-item pre[class*=language-]{font-family:Consolas,Menlo,Monaco,Andale Mono WT,Andale Mono,Lucida Console,Lucida Sans Typewriter,DejaVu Sans Mono,Bitstream Vera Sans Mono,Liberation Mono,Nimbus Mono L,Courier New,Courier,monospace;font-size:14px;line-height:1.375;direction:ltr;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-hyphens:none;-ms-hyphens:none;hyphens:none;background:#faf8f5!important;color:#728fcb}.article-con .article .content-box .content .text-item pre[class*=language-]{padding:.5em;overflow:auto}.article-con .article .content-box .content .text-item:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em}.article-con .article .content-box .content .text-item .token.cdata,.article-con .article .content-box .content .text-item .token.comment,.article-con .article .content-box .content .text-item .token.doctype,.article-con .article .content-box .content .text-item .token.prolog,.article-con .article .content-box .content .text-item .token.punctuation{color:#b6ad9a}.article-con .article .content-box .content .text-item .token.namespace{opacity:.7}.article-con .article .content-box .content .text-item .token.number,.article-con .article .content-box .content .text-item .token.operator,.article-con .article .content-box .content .text-item .token.tag{color:#063289}.article-con .article .content-box .content .text-item .token.function,.article-con .article .content-box .content .text-item .token.property{color:#b29762}.article-con .article .content-box .content .text-item .token.atrule-id,.article-con .article .content-box .content .text-item .token.selector,.article-con .article .content-box .content .text-item .token.tag-id{color:#2d2006}.article-con .article .content-box .content .text-item .token.attr-name,.article-con .article .content-box .content .text-item code.language-javascript{color:#896724}.article-con .article .content-box .content .text-item .language-css .token.string,.article-con .article .content-box .content .text-item .language-scss .token.string,.article-con .article .content-box .content .text-item .style .token.string,.article-con .article .content-box .content .text-item .token.atrule,.article-con .article .content-box .content .text-item .token.attr-value,.article-con .article .content-box .content .text-item .token.boolean,.article-con .article .content-box .content .text-item .token.control,.article-con .article .content-box .content .text-item .token.directive,.article-con .article .content-box .content .text-item .token.entity,.article-con .article .content-box .content .text-item .token.keyword,.article-con .article .content-box .content .text-item .token.regex,.article-con .article .content-box .content .text-item .token.statement,.article-con .article .content-box .content .text-item .token.string,.article-con .article .content-box .content .text-item .token.unit,.article-con .article .content-box .content .text-item .token.url,.article-con .article .content-box .content .text-item code.language-css,.article-con .article .content-box .content .text-item code.language-scss{color:#728fcb}.article-con .article .content-box .content .text-item .token.placeholder,.article-con .article .content-box .content .text-item .token.variable{color:#93abdc}.article-con .article .content-box .content .text-item .token.deleted{text-decoration:line-through}.article-con .article .content-box .content .text-item .token.inserted{border-bottom:1px dotted #2d2006;text-decoration:none}.article-con .article .content-box .content .text-item .token.italic{font-style:italic}.article-con .article .content-box .content .text-item .token.bold,.article-con .article .content-box .content .text-item .token.important{font-weight:700}.article-con .article .content-box .content .text-item .token.important{color:#896724}.article-con .article .content-box .content .text-item .token.entity{cursor:help}.article-con .article .content-box .content .text-item pre>code.highlight{outline:.4em solid #896724;outline-offset:.4em}.article-con .article .content-box .content .text-item .line-numbers .line-numbers-rows{border-right-color:#ece8de}.article-con .article .content-box .content .text-item .line-numbers-rows>span:before{color:#cdc4b1}.article-con .article .content-box .content .text-item .line-highlight{background:rgba(45,32,6,.2);background:-webkit-gradient(linear,left top,right top,color-stop(70%,rgba(45,32,6,.2)),to(rgba(45,32,6,0)));background:linear-gradient(90deg,rgba(45,32,6,.2) 70%,rgba(45,32,6,0))}.article-con .article .content-box .content .text-item img{margin:.6em auto}.article-con .article .content-box .content .text-item b,.article-con .article .content-box .content .text-item strong{font-weight:700;font-style:inherit}.article-con .article .content-box .content .text-item address,.article-con .article .content-box .content .text-item cite,.article-con .article .content-box .content .text-item dfn,.article-con .article .content-box .content .text-item em,.article-con .article .content-box .content .text-item i,.article-con .article .content-box .content .text-item var{font-style:italic;font-weight:inherit}.article-con .article .content-box .content .text-item ol p,.article-con .article .content-box .content .text-item ul p{margin:.6em 0}.article-con .article .content-box .content .text-item ol{list-style:decimal;padding-left:30px}.article-con .article .content-box .content .text-item ul{list-style:disc;padding-left:30px}.article-con .article .content-box .content .text-item a:link,.article-con .article .content-box .content .text-item a:visited{color:#37f;text-decoration:none}.article-con .article .content-box .content .text-item a:active,.article-con .article .content-box .content .text-item a:hover{text-decoration:none}.article-con .article .content-box .content .text-item blockquote{text-indent:0;padding:18px 21px;background-color:#f8fafc;border-radius:8px;overflow:hidden;border-left:8px solid #69f;color:#1c1f21;font-size:1em}.article-con .article .content-box .content .text-item blockquote p{margin:0!important}.article-con .article .content-box .content .text-item code,.article-con .article .content-box .content .text-item kbd,.article-con .article .content-box .content .text-item pre,.article-con .article .content-box .content .text-item samp{font-family:Menlo,Monaco,Consolas,Courier New,monospace}.article-con .article .content-box .content .text-item h1{font-size:1.57143em}.article-con .article .content-box .content .text-item h2{font-size:1.42857em;margin-top:0!important;padding-top:22px;border-top:1px solid #d3d6d9}.article-con .article .content-box .content .text-item h3{font-size:1.14286em}.article-con .article .content-box .content .text-item h4{font-size:1em}.article-con .article .content-box .content .text-item h5{font-size:.92857em}.article-con .article .content-box .content .text-item h6{font-size:.85714em}.article-con .article .content-box .content .text-item blockquote,.article-con .article .content-box .content .text-item h4,.article-con .article .content-box .content .text-item ol,.article-con .article .content-box .content .text-item p,.article-con .article .content-box .content .text-item table,.article-con .article .content-box .content .text-item ul{margin:.8em 0}.article-con .article .content-box .content .text-item h1,.article-con .article .content-box .content .text-item h2,.article-con .article .content-box .content .text-item h3{font-family:inherit;margin:22px 0 10px;font-weight:700;transition:background .5s;-moz-transition:background .5s;-webkit-transition:background .5s;-o-transition:background .5s}.article-con .article .content-box .content .text-item h1.light,.article-con .article .content-box .content .text-item h2.light,.article-con .article .content-box .content .text-item h3.light{background:#9cbaf7}.article-con .article .content-box .content .text-item h4,.article-con .article .content-box .content .text-item h5,.article-con .article .content-box .content .text-item h6{font-weight:700;font-family:inherit}.article-con .article .content-box .content .text-item blockquote:first-child,.article-con .article .content-box .content .text-item h1:first-child,.article-con .article .content-box .content .text-item h2:first-child,.article-con .article .content-box .content .text-item h3:first-child,.article-con .article .content-box .content .text-item h4:first-child,.article-con .article .content-box .content .text-item ol:first-child,.article-con .article .content-box .content .text-item p:first-child,.article-con .article .content-box .content .text-item pre:first-child,.article-con .article .content-box .content .text-item table:first-child,.article-con .article .content-box .content .text-item ul:first-child{margin-top:0}.article-con .article .content-box .content .text-item blockquote ol:last-child,.article-con .article .content-box .content .text-item blockquote p:last-child,.article-con .article .content-box .content .text-item blockquote ul:last-child{margin-bottom:0}.article-con .article .content-box .content .text-item ol,.article-con .article .content-box .content .text-item ul{padding-left:30px}.article-con .article .content-box .content .text-item ol ol,.article-con .article .content-box .content .text-item ol ul,.article-con .article .content-box .content .text-item ul ol,.article-con .article .content-box .content .text-item ul ul{margin-top:0;margin-bottom:0}.article-con .article .content-box .content .text-item audio,.article-con .article .content-box .content .text-item img,.article-con .article .content-box .content .text-item video{max-width:100%;position:static!important}.article-con .article .content-box .content .text-item blockquote p:first-child{margin-top:0}.article-con .article .content-box .content .text-item hr{margin:20px auto;border-top:1px solid #d3d6d9}.article-con .article .content-box .content .text-item kbd{padding:4px 4px 3px;background:#eee;color:#555}.article-con .article .content-box .content .text-item .x-scroll{overflow-x:auto}.article-con .article .content-box .content .text-item pre{padding-left:46px!important;border-radius:8px}.article-con .article .content-box .content .text-item pre ul.pre-numbering{line-height:24px!important;font-family:Courier;font-size:14px;color:#1c1f21;min-width:24px;max-width:46px;position:absolute;left:0;top:36px;text-align:right;padding:10px!important;margin:0!important;list-style-type:none;box-sizing:border-box;background:#d3d6d9}.article-con .article .content-box .content .text-item pre:hover .code-top .right{display:-webkit-box;display:flex;-webkit-box-orient:horizontal;-webkit-box-direction:normal;flex-direction:row;-webkit-box-align:center;align-items:center;-webkit-box-pack:center;justify-content:center}.article-con .article .content-box .content .text-item pre.normal-code{border:1px solid #f7f2f2;overflow:hidden}.article-con .article .content-box .content .text-item pre.normal-code code{margin-top:36px!important}.article-con .article .content-box .content .text-item pre .code-top{position:absolute;top:0;left:0;width:100%;height:36px;background:#fff;box-shadow:0 4px 8px 0 rgba(7,17,27,.06);box-sizing:border-box;padding:0 22px 0 12px;display:-webkit-box;display:flex;-webkit-box-orient:horizontal;-webkit-box-direction:normal;flex-direction:row;-webkit-box-align:center;align-items:center;-webkit-box-pack:center;justify-content:center;-webkit-box-pack:justify;justify-content:space-between;z-index:1}.article-con .article .content-box .content .text-item pre .code-top span{font-size:12px;color:#545c63;position:relative}.article-con .article .content-box .content .text-item pre .code-top span .code{position:absolute;right:0;top:0;opacity:0;z-index:-10}.article-con .article .content-box .content .text-item pre .code-top i{font-size:16px;color:#545c63;padding-right:4px}.article-con .article .content-box .content .text-item pre .code-top .left{display:-webkit-box;display:flex;-webkit-box-orient:horizontal;-webkit-box-direction:normal;flex-direction:row;-webkit-box-align:center;align-items:center;-webkit-box-pack:center;justify-content:center}.article-con .article .content-box .content .text-item pre .code-top .right{display:none;position:relative}.article-con .article .content-box .content .text-item pre .code-top .right span{cursor:pointer;padding:3px;color:#37f;transition:all .3s;-moz-transition:all .3s;-webkit-transition:all .3s;-o-transition:all .3s}.article-con .article .content-box .content .text-item pre .code-top .right span:hover{color:#04c}.article-con .article .content-box .content .text-item pre .code-top .right .copy{position:relative}.article-con .article .content-box .content .text-item pre .code-top .right .copy:before{content:"";position:absolute;width:1px;height:12px;left:0;top:5px;background:#545c63}.article-con .article .content-box .content .text-item pre .code-top .right .copysuccess{position:absolute;background:rgba(242,13,13,.4);font-size:14px;width:100px;height:26px;line-height:26px;text-align:center;border-radius:10px;right:0;bottom:-38px;color:#fff;z-index:2}.article-con .article .content-box .content .text-item pre .code-top .right .copysuccess:after{position:absolute;top:-10px;right:8px;content:"";border-color:transparent transparent rgba(242,13,13,.4);border-style:dashed dashed solid;border-width:0 6px 10px}.article-con .article .content-box .content .text-item pre #code-preview{position:absolute;top:0;right:0;background:rgba(28,31,33,.2);border-radius:0 0 0 4px;font-size:12px;color:#fff;width:44px;height:24px;line-height:24px;text-align:center}.article-con .article .content-box .content .normal-code,.article-con .article .content-box .content img{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.article-con .article .content-box .content .line{cursor:pointer;border-bottom:1px solid #f45a5b}.article-con .article .content-box .content .line .line{border-color:transparent}.article-con .article .content-box .content .note{cursor:pointer;border-bottom:1px dashed #f45a5b}.article-con .article .content-box .content .note .note{border-color:transparent}.clearfix:after{content:"0";display:block;height:0;clear:both;visibility:hidden}.l{float:left}.r{float:right}.transition{transition:all .3s;-moz-transition:all .3s;-webkit-transition:all .3s;-o-transition:all .3s}.ellipsis{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.flex{display:-webkit-box;display:flex;-webkit-box-orient:horizontal;-webkit-box-direction:normal;flex-direction:row;-webkit-box-align:center;align-items:center;-webkit-box-pack:center;justify-content:center}body{-moz-tab-size:4;-o-tab-size:4;tab-size:4}.body .container{width:100%;margin:0 auto;min-height:400px;position:relative;background:#f3f5f6;padding-bottom:60px;box-sizing:border-box}</style></head><body><div class="body"><div class="container"><div class="article-con"><div class="article"><div class="content-box"><div class="content"><div class="content-item text-item"><div class="cl-preview-section"><p>官方地址： <a href="https://developers.google.com/protocol-buffers/docs/proto3">https://developers.google.com/protocol-buffers/docs/proto3</a><br/>
+<a/></p>
+</div><div class="cl-preview-section"><h1 id="定义一个消息类型">定义一个消息类型</h1>
+</div><div class="cl-preview-section"><p>先来看一个非常简单的例子。假设你想定义一个“搜索请求”的消息格式，每一个请求含有一个查询字符串、你感兴趣的查询结果所在的页数，以及每一页多少条查询结果。可以采用如下的方式来定义消息类型的.proto文件了：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf">syntax <span class="token operator">=</span> <span class="token string">"proto3"</span><span class="token punctuation">;</span>
+<span class="token keyword">message</span> SearchRequest <span class="token punctuation">{</span>
+  <span class="token primitive symbol">string</span> query <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+  <span class="token primitive symbol">int32</span> page_number <span class="token operator">=</span> <span class="token number">2</span><span class="token punctuation">;</span>
+  <span class="token primitive symbol">int32</span> result_per_page <span class="token operator">=</span> <span class="token number">3</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><ul>
+<li>文件的第一行指定了你正在使用proto3语法：如果你没有指定这个，编译器会使用proto2。这个指定语法行必须是文件的非空非注释的第一个行。</li>
+<li>SearchRequest消息格式有3个字段，在消息中承载的数据分别对应于每一个字段。其中每个字段都有一个名字和一种类型。<br/>
+<a/></li>
+</ul>
+</div><div class="cl-preview-section"><h2 id="指定字段类型">指定字段类型</h2>
+</div><div class="cl-preview-section"><p>在上面的例子中，所有字段都是标量类型：两个整型（page_number和result_per_page），一个string类型（query）。当然，你也可以为字段指定其他的合成类型，包括枚举（enumerations）或其他消息类型。<br/>
+<a/></p>
+</div><div class="cl-preview-section"><h2 id="分配标识号">分配标识号</h2>
+</div><div class="cl-preview-section"><p>正如你所见，在消息定义中，每个字段都有唯一的一个数字标识符。这些标识符是用来在消息的二进制格式中识别各个字段的，一旦开始使用就不能够再改变。注：[1,15]之内的标识号在编码的时候会占用一个字节。[16,2047]之内的标识号则占用2个字节。所以应该为那些频繁出现的消息元素保留 [1,15]之内的标识号。切记：要为将来有可能添加的、频繁出现的标识号预留一些标识号。<br/>最小的标识号可以从1开始，最大到2^29 - 1, or 536,870,911。不可以使用其中的[19000－19999]（ (从FieldDescriptor::kFirstReservedNumber 到 FieldDescriptor::kLastReservedNumber)）的标识号， Protobuf协议实现中对这些进行了预留。如果非要在.proto文件中使用这些预留标识号，编译时就会报警。同样你也不能使用早期<a href="https://developers.google.com/protocol-buffers/docs/proto3?hl=zh-cn#reserved">保留</a>的标识号。<br/>
+<a/></p>
+</div><div class="cl-preview-section"><h2 id="指定字段规则">指定字段规则</h2>
+</div><div class="cl-preview-section"><p>所指定的消息字段修饰符必须是如下之一：</p>
+</div><div class="cl-preview-section"><ul>
+<li>singular：一个格式良好的消息应该有0个或者1个这种字段（但是不能超过1个）。</li>
+<li>repeated：在一个格式良好的消息中，这种字段可以重复任意多次（包括0次）。重复的值的顺序会被保留。<br/>在proto3中，repeated的标量域默认情况虾使用packed。<br/>你可以了解更多的pakced属性在<a href="https://developers.google.com/protocol-buffers/docs/encoding?hl=zh-cn#packed">Protocol Buffer 编码</a><br/>
+<a/></li>
+</ul>
+</div><div class="cl-preview-section"><h2 id="添加更多消息类型">添加更多消息类型</h2>
+</div><div class="cl-preview-section"><p>在一个.proto文件中可以定义多个消息类型。在定义多个相关的消息的时候，这一点特别有用——例如，如果想定义与SearchResponse消息类型对应的回复消息格式的话，你可以将它添加到相同的.proto文件中，如：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">message</span> SearchRequest <span class="token punctuation">{</span>
+  <span class="token primitive symbol">string</span> query <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+  <span class="token primitive symbol">int32</span> page_number <span class="token operator">=</span> <span class="token number">2</span><span class="token punctuation">;</span>
+  <span class="token primitive symbol">int32</span> result_per_page <span class="token operator">=</span> <span class="token number">3</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+<span class="token keyword">message</span> SearchResponse <span class="token punctuation">{</span>
+ <span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p><a/></p>
+</div><div class="cl-preview-section"><h2 id="添加注释">添加注释</h2>
+</div><div class="cl-preview-section"><p>向.proto文件添加注释，可以使用C/C++/java风格的双斜杠（//） 语法格式，如：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">message</span> SearchRequest <span class="token punctuation">{</span>
+  <span class="token primitive symbol">string</span> query <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+  <span class="token primitive symbol">int32</span> page_number <span class="token operator">=</span> <span class="token number">2</span><span class="token punctuation">;</span>  <span class="token comment">// Which page number do we want?</span>
+  <span class="token primitive symbol">int32</span> result_per_page <span class="token operator">=</span> <span class="token number">3</span><span class="token punctuation">;</span>  <span class="token comment">// Number of results to return per page.</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p><a/></p>
+</div><div class="cl-preview-section"><h2 id="保留标识符（reserved）">保留标识符（Reserved）</h2>
+</div><div class="cl-preview-section"><p>如果你通过删除或者注释所有域，以后的用户可以重用标识号当你重新更新类型的时候。如果你使用旧版本加载相同的.proto文件这会导致严重的问题，包括数据损坏、隐私错误等等。现在有一种确保不会发生这种情况的方法就是指定保留标识符（and/or names, which can also cause issues for JSON serialization不明白什么意思），protocol buffer的编译器会警告未来尝试使用这些域标识符的用户。</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">message</span> Foo <span class="token punctuation">{</span>
+  <span class="token builtin">reserved</span> <span class="token number">2</span><span class="token punctuation">,</span> <span class="token number">15</span><span class="token punctuation">,</span> <span class="token number">9</span> to <span class="token number">11</span><span class="token punctuation">;</span>
+  <span class="token builtin">reserved</span> <span class="token string">"foo"</span><span class="token punctuation">,</span> <span class="token string">"bar"</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p>注：不要在同一行reserved声明中同时声明域名字和标识号<br/>
+<a/></p>
+</div><div class="cl-preview-section"><h2 id="从.proto文件生成了什么？">从.proto文件生成了什么？</h2>
+</div><div class="cl-preview-section"><p>当用protocol buffer编译器来运行.proto文件时，编译器将生成所选择语言的代码，这些代码可以操作在.proto文件中定义的消息类型，包括获取、设置字段值，将消息序列化到一个输出流中，以及从一个输入流中解析消息。</p>
+</div><div class="cl-preview-section"><ul>
+<li>对C++来说，编译器会为每个.proto文件生成一个.h文件和一个.cc文件，.proto文件中的每一个消息有一个对应的类。</li>
+<li>对Java来说，编译器为每一个消息类型生成了一个.java文件，以及一个特殊的Builder类（该类是用来创建消息类接口的）。</li>
+<li>对Python来说，有点不太一样——Python编译器为.proto文件中的每个消息类型生成一个含有静态描述符的模块，，该模块与一个元类（metaclass）在运行时（runtime）被用来创建所需的Python数据访问类。</li>
+<li>对go来说，编译器会位每个消息类型生成了一个.pd.go文件。</li>
+<li>对于Ruby来说，编译器会为每个消息类型生成了一个.rb文件。</li>
+<li>javaNano来说，编译器输出类似域java但是没有Builder类</li>
+<li>对于Objective-C来说，编译器会为每个消息类型生成了一个pbobjc.h文件和pbobjcm文件，.proto文件中的每一个消息有一个对应的类。</li>
+<li>对于C#来说，编译器会为每个消息类型生成了一个.cs文件，.proto文件中的每一个消息有一个对应的类。</li>
+</ul>
+</div><div class="cl-preview-section"><p>你可以从如下的文档链接中获取每种语言更多API。<a href="https://developers.google.com/protocol-buffers/docs/reference/overview?hl=zh-cn">API Reference</a><br/>
+<a/></p>
+</div><div class="cl-preview-section"><h1 id="标量数值类型">标量数值类型</h1>
+</div><div class="cl-preview-section"><p>一个标量消息字段可以含有一个如下的类型——该表格展示了定义于.proto文件中的类型，以及与之对应的、在自动生成的访问类中定义的类型：</p>
+</div><div class="cl-preview-section"><div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>.proto Type</th>
+<th>Notes</th>
+<th>Go Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>double</td>
+<td/>
+<td>float64</td>
+</tr>
+<tr>
+<td>float</td>
+<td/>
+<td>float32</td>
+</tr>
+<tr>
+<td>int32</td>
+<td>使用变长编码，对于负值的效率很低，如果你的域有可能有负值，请使用sint64替代</td>
+<td>int32</td>
+</tr>
+<tr>
+<td>uint32</td>
+<td>使用变长编码</td>
+<td>uint32</td>
+</tr>
+<tr>
+<td>uint64</td>
+<td>使用变长编码</td>
+<td>uint64</td>
+</tr>
+<tr>
+<td>sint32</td>
+<td>使用变长编码，这些编码在负值时比int32高效的多</td>
+<td>int32</td>
+</tr>
+<tr>
+<td>sint64</td>
+<td>使用变长编码，有符号的整型值。编码时比通常的int64高效。</td>
+<td>int64</td>
+</tr>
+<tr>
+<td>fixed32</td>
+<td>总是4个字节，如果数值总是比总是比228大的话，这个类型会比uint32高效。</td>
+<td>uint32</td>
+</tr>
+<tr>
+<td>fixed64</td>
+<td>总是8个字节，如果数值总是比总是比256大的话，这个类型会比uint64高效。</td>
+<td>uint64</td>
+</tr>
+<tr>
+<td>sfixed32</td>
+<td>总是4个字节</td>
+<td>int32</td>
+</tr>
+<tr>
+<td>sfixed64</td>
+<td>总是8个字节</td>
+<td>int64</td>
+</tr>
+<tr>
+<td>bool</td>
+<td/>
+<td>bool</td>
+</tr>
+<tr>
+<td>string</td>
+<td>一个字符串必须是UTF-8编码或者7-bit ASCII编码的文本。</td>
+<td>string</td>
+</tr>
+<tr>
+<td>bytes</td>
+<td>可能包含任意顺序的字节数据。</td>
+<td>[]byte</td>
+</tr>
+</tbody>
+</table>
+</div></div><div class="cl-preview-section"><p>你可以在文章<a href="https://developers.google.com/protocol-buffers/docs/encoding?hl=zh-cn">Protocol Buffer 编码</a>中，找到更多“序列化消息时各种类型如何编码”的信息。</p>
+</div><div class="cl-preview-section"><ol>
+<li>在java中，无符号32位和64位整型被表示成他们的整型对应形似，最高位被储存在标志位中。</li>
+<li>对于所有的情况，设定值会执行类型检查以确保此值是有效。</li>
+<li>64位或者无符号32位整型在解码时被表示成为ilong，但是在设置时可以使用int型值设定，在所有的情况下，值必须符合其设置其类型的要求。</li>
+<li>python中string被表示成在解码时表示成unicode。但是一个ASCIIstring可以被表示成str类型。</li>
+<li>Integer在64位的机器上使用，string在32位机器上使用<br/>
+<a/></li>
+</ol>
+</div><div class="cl-preview-section"><h1 id="默认值">默认值</h1>
+</div><div class="cl-preview-section"><p>当一个消息被解析的时候，如果被编码的信息不包含一个特定的singular元素，被解析的对象锁对应的域被设置位一个默认值，对于不同类型指定如下：</p>
+</div><div class="cl-preview-section"><ul>
+<li>对于strings，默认是一个空string</li>
+<li>对于bytes，默认是一个空的bytes</li>
+<li>对于bools，默认是false</li>
+<li>对于数值类型，默认是0</li>
+<li>对于枚举，默认是第一个定义的枚举值，必须为0;</li>
+<li>对于消息类型（message），域没有被设置，确切的消息是根据语言确定的，详见<a href="https://developers.google.com/protocol-buffers/docs/reference/overview?hl=zh-cn">generated code guide</a><br/>对于可重复域的默认值是空（通常情况下是对应语言中空列表）。<br/>注：对于标量消息域，一旦消息被解析，就无法判断域释放被设置为默认值（例如，例如boolean值是否被设置为false）还是根本没有被设置。你应该在定义你的消息类型时非常注意。例如，比如你不应该定义boolean的默认值false作为任何行为的触发方式。也应该注意如果一个标量消息域被设置为标志位，这个值不应该被序列化传输。<br/>查看<a href="https://developers.google.com/protocol-buffers/docs/reference/overview?hl=zh-cn">generated code guide</a>选择你的语言的默认值的工作细节。<br/>
+<a/></li>
+</ul>
+</div><div class="cl-preview-section"><h1 id="枚举">枚举</h1>
+</div><div class="cl-preview-section"><p>当需要定义一个消息类型的时候，可能想为一个字段指定某“预定义值序列”中的一个值。例如，假设要为每一个SearchRequest消息添加一个 corpus字段，而corpus的值可能是UNIVERSAL，WEB，IMAGES，LOCAL，NEWS，PRODUCTS或VIDEO中的一个。 其实可以很容易地实现这一点：通过向消息定义中添加一个枚举（enum）并且为每个可能的值定义一个常量就可以了。<br/>在下面的例子中，在消息格式中添加了一个叫做Corpus的枚举类型——它含有所有可能的值 ——以及一个类型为Corpus的字段：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">message</span> SearchRequest <span class="token punctuation">{</span>
+  <span class="token primitive symbol">string</span> query <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+  <span class="token primitive symbol">int32</span> page_number <span class="token operator">=</span> <span class="token number">2</span><span class="token punctuation">;</span>
+  <span class="token primitive symbol">int32</span> result_per_page <span class="token operator">=</span> <span class="token number">3</span><span class="token punctuation">;</span>
+  <span class="token keyword">enum</span> Corpus <span class="token punctuation">{</span>
+    UNIVERSAL <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">;</span>
+    WEB <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+    IMAGES <span class="token operator">=</span> <span class="token number">2</span><span class="token punctuation">;</span>
+    LOCAL <span class="token operator">=</span> <span class="token number">3</span><span class="token punctuation">;</span>
+    NEWS <span class="token operator">=</span> <span class="token number">4</span><span class="token punctuation">;</span>
+    PRODUCTS <span class="token operator">=</span> <span class="token number">5</span><span class="token punctuation">;</span>
+    VIDEO <span class="token operator">=</span> <span class="token number">6</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+  Corpus corpus <span class="token operator">=</span> <span class="token number">4</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p>如你所见，Corpus枚举的第一个常量映射为0：每个枚举类型必须将其第一个类型映射为0，这是因为：</p>
+</div><div class="cl-preview-section"><ul>
+<li>必须有有一个0值，我们可以用这个0值作为默认值。</li>
+<li>这个零值必须为第一个元素，为了兼容proto2语义，枚举类的第一个值总是默认值。<br/>你可以通过将不同的枚举常量指定位相同的值。如果这样做你需要将allow_alias设定位true，否则编译器会在别名的地方产生一个错误信息。</li>
+</ul>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">enum</span> EnumAllowingAlias <span class="token punctuation">{</span>
+  option allow_alias <span class="token operator">=</span> <span class="token boolean">true</span><span class="token punctuation">;</span>
+  UNKNOWN <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">;</span>
+  STARTED <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+  RUNNING <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+<span class="token keyword">enum</span> EnumNotAllowingAlias <span class="token punctuation">{</span>
+  UNKNOWN <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">;</span>
+  STARTED <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+  <span class="token comment">// RUNNING = 1;  // Uncommenting this line will cause a compile error inside Google and a warning message outside.</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p>枚举常量必须在32位整型值的范围内。因为enum值是使用可变编码方式的，对负数不够高效，因此不推荐在enum中使用负数。如上例所示，可以在 一个消息定义的内部或外部定义枚举——这些枚举可以在.proto文件中的任何消息定义里重用。当然也可以在一个消息中声明一个枚举类型，而在另一个不同 的消息中使用它——采用MessageType.EnumType的语法格式。<br/>当对一个使用了枚举的.proto文件运行protocol buffer编译器的时候，生成的代码中将有一个对应的enum（对Java或C++来说），或者一个特殊的EnumDescriptor类（对 Python来说），它被用来在运行时生成的类中创建一系列的整型值符号常量（symbolic constants）。<br/>在反序列化的过程中，无法识别的枚举值会被保存在消息中，虽然这种表示方式需要依据所使用语言而定。在那些支持开放枚举类型超出指定范围之外的语言中（例如C++和Go），为识别的值会被表示成所支持的整型。在使用封闭枚举类型的语言中（Java），使用枚举中的一个类型来表示未识别的值，并且可以使用所支持整型来访问。在其他情况下，如果解析的消息被序列号，未识别的值将保持原样。<br/>关于如何在你的应用程序的消息中使用枚举的更多信息，请查看所选择的语言<a href="http://code.google.com/intl/zh-CN/apis/protocolbuffers/docs/reference/overview.html%E3%80%82">generated code guide</a><br/>
+<a/></p>
+</div><div class="cl-preview-section"><h1 id="使用其他消息类型">使用其他消息类型</h1>
+</div><div class="cl-preview-section"><p>你可以将其他消息类型用作字段类型。例如，假设在每一个SearchResponse消息中包含Result消息，此时可以在相同的.proto文件中定义一个Result消息类型，然后在SearchResponse消息中指定一个Result类型的字段，如：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">message</span> SearchResponse <span class="token punctuation">{</span>
+  <span class="token builtin">repeated</span> Result results <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+<span class="token keyword">message</span> Result <span class="token punctuation">{</span>
+  <span class="token primitive symbol">string</span> url <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+  <span class="token primitive symbol">string</span> title <span class="token operator">=</span> <span class="token number">2</span><span class="token punctuation">;</span>
+  <span class="token builtin">repeated</span> <span class="token primitive symbol">string</span> snippets <span class="token operator">=</span> <span class="token number">3</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p><a/></p>
+</div><div class="cl-preview-section"><h2 id="导入定义">导入定义</h2>
+</div><div class="cl-preview-section"><p>在上面的例子中，Result消息类型与SearchResponse是定义在同一文件中的。如果想要使用的消息类型已经在其他.proto文件中已经定义过了呢？<br/>你可以通过导入（importing）其他.proto文件中的定义来使用它们。要导入其他.proto文件的定义，你需要在你的文件中添加一个导入声明，如：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">import</span> <span class="token string">"myproject/other_protos.proto"</span><span class="token punctuation">;</span>
+</code></pre>
+</div><div class="cl-preview-section"><p>默认情况下你只能使用直接导入的.proto文件中的定义. 然而， 有时候你需要移动一个.proto文件到一个新的位置， 可以不直接移动.proto文件， 只需放入一个伪 .proto 文件在老的位置， 然后使用import public转向新的位置。import public 依赖性会通过任意导入包含import public声明的proto文件传递。例如：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token comment">// 这是新的proto</span>
+<span class="token comment">// All definitions are moved here</span>
+</code></pre>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token comment">// 这是久的proto</span>
+<span class="token comment">// 这是所有客户端正在导入的包</span>
+<span class="token keyword">import</span> public <span class="token string">"new.proto"</span><span class="token punctuation">;</span>
+<span class="token keyword">import</span> <span class="token string">"other.proto"</span><span class="token punctuation">;</span>
+</code></pre>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token comment">// 客户端proto</span>
+<span class="token keyword">import</span> <span class="token string">"old.proto"</span><span class="token punctuation">;</span>
+<span class="token comment">// 现在你可以使用新久两种包的proto定义了。</span>
+</code></pre>
+</div><div class="cl-preview-section"><p>通过在编译器命令行参数中使用<code>-I/--proto_path</code>protocal 编译器会在指定目录搜索要导入的文件。如果没有给出标志，编译器会搜索编译命令被调用的目录。通常你只要指定proto_path标志为你的工程根目录就好。并且指定好导入的正确名称就好。<br/>
+<a/></p>
+</div><div class="cl-preview-section"><h2 id="使用proto2消息类型">使用proto2消息类型</h2>
+</div><div class="cl-preview-section"><p>在你的proto3消息中导入proto2的消息类型也是可以的，反之亦然，然后proto2枚举不可以直接在proto3的标识符中使用（如果仅仅在proto2消息中使用是可以的）。<br/>
+<a/></p>
+</div><div class="cl-preview-section"><h2 id="嵌套类型">嵌套类型</h2>
+</div><div class="cl-preview-section"><p>你可以在其他消息类型中定义、使用消息类型，在下面的例子中，Result消息就定义在SearchResponse消息内，如：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">message</span> SearchResponse <span class="token punctuation">{</span>
+  <span class="token keyword">message</span> Result <span class="token punctuation">{</span>
+    <span class="token primitive symbol">string</span> url <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+    <span class="token primitive symbol">string</span> title <span class="token operator">=</span> <span class="token number">2</span><span class="token punctuation">;</span>
+    <span class="token builtin">repeated</span> <span class="token primitive symbol">string</span> snippets <span class="token operator">=</span> <span class="token number">3</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+  <span class="token builtin">repeated</span> Result results <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p>如果你想在它的父消息类型的外部重用这个消息类型，你需要以Parent.Type的形式使用它，如：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">message</span> SomeOtherMessage <span class="token punctuation">{</span>
+  SearchResponse<span class="token punctuation">.</span>Result result <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p>当然，你也可以将消息嵌套任意多层，如：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">message</span> Outer <span class="token punctuation">{</span>                  <span class="token comment">// Level 0</span>
+  <span class="token keyword">message</span> MiddleAA <span class="token punctuation">{</span>  <span class="token comment">// Level 1</span>
+    <span class="token keyword">message</span> Inner <span class="token punctuation">{</span>   <span class="token comment">// Level 2</span>
+      <span class="token primitive symbol">int64</span> ival <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+      <span class="token primitive symbol">bool</span>  booly <span class="token operator">=</span> <span class="token number">2</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+  <span class="token punctuation">}</span>
+  <span class="token keyword">message</span> MiddleBB <span class="token punctuation">{</span>  <span class="token comment">// Level 1</span>
+    <span class="token keyword">message</span> Inner <span class="token punctuation">{</span>   <span class="token comment">// Level 2</span>
+      <span class="token primitive symbol">int32</span> ival <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+      <span class="token primitive symbol">bool</span>  booly <span class="token operator">=</span> <span class="token number">2</span><span class="token punctuation">;</span>
+    <span class="token punctuation">}</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p><a/></p>
+</div><div class="cl-preview-section"><h2 id="更新一个消息类型">更新一个消息类型</h2>
+</div><div class="cl-preview-section"><p>如果一个已有的消息格式已无法满足新的需求——如，要在消息中添加一个额外的字段——但是同时旧版本写的代码仍然可用。不用担心！更新消息而不破坏已有代码是非常简单的。在更新时只要记住以下的规则即可。</p>
+</div><div class="cl-preview-section"><ul>
+<li>不要更改任何已有的字段的数值标识。</li>
+<li>如果你增加新的字段，使用旧格式的字段仍然可以被你新产生的代码所解析。你应该记住这些元素的默认值这样你的新代码就可以以适当的方式和旧代码产生的数据交互。相似的，通过新代码产生的消息也可以被旧代码解析：只不过新的字段会被忽视掉。注意，未被识别的字段会在反序列化的过程中丢弃掉，所以如果消息再被传递给新的代码，新的字段依然是不可用的（这和proto2中的行为是不同的，在proto2中未定义的域依然会随着消息被序列化）</li>
+<li>非required的字段可以移除——只要它们的标识号在新的消息类型中不再使用（更好的做法可能是重命名那个字段，例如在字段前添加“OBSOLETE_”前缀，那样的话，使用的.proto文件的用户将来就不会无意中重新使用了那些不该使用的标识号）。</li>
+<li>int32, uint32, int64, uint64,和bool是全部兼容的，这意味着可以将这些类型中的一个转换为另外一个，而不会破坏向前、 向后的兼容性。如果解析出来的数字与对应的类型不相符，那么结果就像在C++中对它进行了强制类型转换一样（例如，如果把一个64位数字当作int32来 读取，那么它就会被截断为32位的数字）。</li>
+<li>sint32和sint64是互相兼容的，但是它们与其他整数类型不兼容。</li>
+<li>string和bytes是兼容的——只要bytes是有效的UTF-8编码。</li>
+<li>嵌套消息与bytes是兼容的——只要bytes包含该消息的一个编码过的版本。</li>
+<li>fixed32与sfixed32是兼容的，fixed64与sfixed64是兼容的。</li>
+<li>枚举类型与int32，uint32，int64和uint64相兼容（注意如果值不相兼容则会被截断），然而在客户端反序列化之后他们可能会有不同的处理方式，例如，未识别的proto3枚举类型会被保留在消息中，但是他的表示方式会依照语言而定。int类型的字段总会保留他们的<br/>
+<a/></li>
+</ul>
+</div><div class="cl-preview-section"><h1 id="any">Any</h1>
+</div><div class="cl-preview-section"><p>Any类型消息允许你在没有指定他们的.proto定义的情况下使用消息作为一个嵌套类型。一个Any类型包括一个可以被序列化bytes类型的任意消息，以及一个URL作为一个全局标识符和解析消息类型。为了使用Any类型，你需要导入<code>import google/protobuf/any.proto</code></p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">import</span> <span class="token string">"google/protobuf/any.proto"</span><span class="token punctuation">;</span>
+<span class="token keyword">message</span> ErrorStatus <span class="token punctuation">{</span>
+  <span class="token primitive symbol">string</span> <span class="token keyword">message</span> <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+  <span class="token builtin">repeated</span> google<span class="token punctuation">.</span>protobuf<span class="token punctuation">.</span>Any details <span class="token operator">=</span> <span class="token number">2</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p>对于给定的消息类型的默认类型URL是<code>type.googleapis.com/packagename.messagename</code>。<br/>不同语言的实现会支持动态库以线程安全的方式去帮助封装或者解封装Any值。例如在java中，Any类型会有特殊的<code>pack()</code>和<code>unpack()</code>访问器，在C++中会有<code>PackFrom()</code>和<code>UnpackTo()</code>方法。</p>
+</div><div class="cl-preview-section"><pre class=" language-cpp"><code class="prism  language-cpp"><span class="token comment">// Storing an arbitrary message type in Any.</span>
+NetworkErrorDetails details <span class="token operator">=</span> <span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">;</span>
+ErrorStatus status<span class="token punctuation">;</span>
+status<span class="token punctuation">.</span><span class="token function">add_details</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">-</span><span class="token operator">&gt;</span><span class="token function">PackFrom</span><span class="token punctuation">(</span>details<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token comment">// Reading an arbitrary message from Any.</span>
+ErrorStatus status <span class="token operator">=</span> <span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">;</span>
+<span class="token keyword">for</span> <span class="token punctuation">(</span><span class="token keyword">const</span> Any<span class="token operator">&amp;</span> detail <span class="token operator">:</span> status<span class="token punctuation">.</span><span class="token function">details</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+  <span class="token keyword">if</span> <span class="token punctuation">(</span>detail<span class="token punctuation">.</span>Is<span class="token operator">&lt;</span>NetworkErrorDetails<span class="token operator">&gt;</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+    NetworkErrorDetails network_error<span class="token punctuation">;</span>
+    detail<span class="token punctuation">.</span><span class="token function">UnpackTo</span><span class="token punctuation">(</span><span class="token operator">&amp;</span>network_error<span class="token punctuation">)</span><span class="token punctuation">;</span>
+    <span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span> processing network_error <span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p><strong>目前，用于Any类型的动态库仍在开发之中</strong><br/>如果你已经很熟悉<a href="https://developers.google.com/protocol-buffers/docs/proto?hl=zh-cn">proto2语法</a>，使用Any替换<a href="https://developers.google.com/protocol-buffers/docs/proto?hl=zh-cn#extensions">拓展</a><br/>
+<a/></p>
+</div><div class="cl-preview-section"><h1 id="oneof">Oneof</h1>
+</div><div class="cl-preview-section"><p>如果你的消息中有很多可选字段， 并且同时至多一个字段会被设置， 你可以加强这个行为，使用oneof特性节省内存.<br/>Oneof字段就像可选字段， 除了它们会共享内存， 至多一个字段会被设置。 设置其中一个字段会清除其它字段。 你可以使用<code>case()</code>或者<code>WhichOneof()</code> 方法检查哪个oneof字段被设置， 看你使用什么语言了.<br/>
+<a/></p>
+</div><div class="cl-preview-section"><h2 id="使用oneof">使用Oneof</h2>
+</div><div class="cl-preview-section"><p>为了在.proto定义Oneof字段， 你需要在名字前面加上oneof关键字, 比如下面例子的test_oneof:</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">message</span> SampleMessage <span class="token punctuation">{</span>
+  oneof test_oneof <span class="token punctuation">{</span>
+    <span class="token primitive symbol">string</span> name <span class="token operator">=</span> <span class="token number">4</span><span class="token punctuation">;</span>
+    SubMessage sub_message <span class="token operator">=</span> <span class="token number">9</span><span class="token punctuation">;</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p>然后你可以增加oneof字段到 oneof 定义中. 你可以增加任意类型的字段, 但是不能使用repeated 关键字.<br/>在产生的代码中, oneof字段拥有同样的 getters 和setters， 就像正常的可选字段一样. 也有一个特殊的方法来检查到底那个字段被设置. 你可以在相应的语言<a href="https://developers.google.com/protocol-buffers/docs/reference/overview?hl=zh-cn">API指南</a>中找到oneof API介绍.<br/>
+<a/></p>
+</div><div class="cl-preview-section"><h2 id="oneof-特性">Oneof 特性</h2>
+</div><div class="cl-preview-section"><ul>
+<li>设置oneof会自动清楚其它oneof字段的值. 所以设置多次后，只有最后一次设置的字段有值.</li>
+</ul>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf">SampleMessage <span class="token keyword">message</span><span class="token punctuation">;</span>
+<span class="token keyword">message</span><span class="token punctuation">.</span><span class="token function">set_name</span><span class="token punctuation">(</span><span class="token string">"name"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token function">CHECK</span><span class="token punctuation">(</span><span class="token keyword">message</span><span class="token punctuation">.</span><span class="token function">has_name</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token keyword">message</span><span class="token punctuation">.</span><span class="token function">mutable_sub_message</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>   <span class="token comment">// Will clear name field.</span>
+<span class="token function">CHECK</span><span class="token punctuation">(</span><span class="token operator">!</span><span class="token keyword">message</span><span class="token punctuation">.</span><span class="token function">has_name</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre>
+</div><div class="cl-preview-section"><ul>
+<li>如果解析器遇到同一个oneof中有多个成员，只有最会一个会被解析成消息。</li>
+<li>oneof不支持<code>repeated</code>.</li>
+<li>反射API对oneof 字段有效.</li>
+<li>如果使用C++,需确保代码不会导致内存泄漏. 下面的代码会崩溃， 因为<code>sub_message</code> 已经通过<code>set_name()</code>删除了</li>
+</ul>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf">SampleMessage <span class="token keyword">message</span><span class="token punctuation">;</span>
+SubMessage<span class="token operator">*</span> sub_message <span class="token operator">=</span> <span class="token keyword">message</span><span class="token punctuation">.</span><span class="token function">mutable_sub_message</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token keyword">message</span><span class="token punctuation">.</span><span class="token function">set_name</span><span class="token punctuation">(</span><span class="token string">"name"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>      <span class="token comment">// Will delete sub_message</span>
+sub_message<span class="token operator">-</span><span class="token operator">&gt;</span>set_<span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span>            <span class="token comment">// Crashes here</span>
+</code></pre>
+</div><div class="cl-preview-section"><ul>
+<li>在C++中，如果你使用<code>Swap()</code>两个oneof消息，每个消息，两个消息将拥有对方的值，例如在下面的例子中，<code>msg1</code>会拥有<code>sub_message</code>并且<code>msg2</code>会有<code>name</code>。</li>
+</ul>
+</div><div class="cl-preview-section"><pre class=" language-cpp"><code class="prism  language-cpp">SampleMessage msg1<span class="token punctuation">;</span>
+msg1<span class="token punctuation">.</span><span class="token function">set_name</span><span class="token punctuation">(</span><span class="token string">"name"</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+SampleMessage msg2<span class="token punctuation">;</span>
+msg2<span class="token punctuation">.</span><span class="token function">mutable_sub_message</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+msg1<span class="token punctuation">.</span><span class="token function">swap</span><span class="token punctuation">(</span><span class="token operator">&amp;</span>msg2<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token function">CHECK</span><span class="token punctuation">(</span>msg1<span class="token punctuation">.</span><span class="token function">has_sub_message</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token function">CHECK</span><span class="token punctuation">(</span>msg2<span class="token punctuation">.</span><span class="token function">has_name</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+</code></pre>
+</div><div class="cl-preview-section"><p><a/></p>
+</div><div class="cl-preview-section"><h2 id="向后兼容性问题">向后兼容性问题</h2>
+</div><div class="cl-preview-section"><p>当增加或者删除oneof字段时一定要小心. 如果检查oneof的值返回<code>None/NOT_SET</code>, 它意味着oneof字段没有被赋值或者在一个不同的版本中赋值了。 你不会知道是哪种情况，因为没有办法判断如果未识别的字段是一个oneof字段。<br/>Tage 重用问题：</p>
+</div><div class="cl-preview-section"><ul>
+<li>将字段移入或移除oneof：在消息被序列号或者解析后，你也许会失去一些信息（有些字段也许会被清除）</li>
+<li>删除一个字段或者加入一个字段：在消息被序列号或者解析后，这也许会清除你现在设置的oneof字段</li>
+<li>分离或者融合oneof：行为与移动常规字段相似。<br/>
+<a/></li>
+</ul>
+</div><div class="cl-preview-section"><h1 id="map（映射）">Map（映射）</h1>
+</div><div class="cl-preview-section"><p>如果你希望创建一个关联映射，protocol buffer提供了一种快捷的语法：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf">map<span class="token operator">&lt;</span>key_type<span class="token punctuation">,</span> value_type<span class="token operator">&gt;</span> map_field <span class="token operator">=</span> N<span class="token punctuation">;</span>
+</code></pre>
+</div><div class="cl-preview-section"><p>其中<code>key_type</code>可以是任意Integer或者string类型（所以，除了floating和bytes的任意标量类型都是可以的）<code>value_type</code>可以是任意类型。<br/>例如，如果你希望创建一个project的映射，每个<code>Projecct</code>使用一个string作为key，你可以像下面这样定义：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf">map<span class="token operator">&lt;</span><span class="token primitive symbol">string</span><span class="token punctuation">,</span> Project<span class="token operator">&gt;</span> projects <span class="token operator">=</span> <span class="token number">3</span><span class="token punctuation">;</span>
+</code></pre>
+</div><div class="cl-preview-section"><ul>
+<li>Map的字段可以是repeated。</li>
+<li>序列化后的顺序和map迭代器的顺序是不确定的，所以你不要期望以固定顺序处理Map</li>
+<li>当为.proto文件产生生成文本格式的时候，map会按照key 的顺序排序，数值化的key会按照数值排序。</li>
+<li>从序列化中解析或者融合时，如果有重复的key则后一个key不会被使用，当从文本格式中解析map时，如果存在重复的key。</li>
+</ul>
+</div><div class="cl-preview-section"><p>生成map的API现在对于所有proto3支持的语言都可用了，你可以从<a href="https://developers.google.com/protocol-buffers/docs/reference/overview?hl=zh-cn">API指南</a>找到更多信息。<br/>
+<a/></p>
+</div><div class="cl-preview-section"><h2 id="向后兼容性问题-1">向后兼容性问题</h2>
+</div><div class="cl-preview-section"><p>map语法序列化后等同于如下内容，因此即使是不支持map语法的protocol buffer实现也是可以处理你的数据的：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">message</span> MapFieldEntry <span class="token punctuation">{</span>
+  key_type key <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+  value_type value <span class="token operator">=</span> <span class="token number">2</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+<span class="token builtin">repeated</span> MapFieldEntry map_field <span class="token operator">=</span> N<span class="token punctuation">;</span>
+</code></pre>
+</div><div class="cl-preview-section"><p><a/></p>
+</div><div class="cl-preview-section"><h1 id="包">包</h1>
+</div><div class="cl-preview-section"><p>当然可以为.proto文件新增一个可选的package声明符，用来防止不同的消息类型有命名冲突。如：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">package</span> foo<span class="token punctuation">.</span>bar<span class="token punctuation">;</span>
+<span class="token keyword">message</span> Open <span class="token punctuation">{</span> <span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span> <span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p>在其他的消息格式定义中可以使用包名+消息名的方式来定义域的类型，如：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token keyword">message</span> Foo <span class="token punctuation">{</span>
+  <span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span>
+  <span class="token builtin">required</span> foo<span class="token punctuation">.</span>bar<span class="token punctuation">.</span>Open open <span class="token operator">=</span> <span class="token number">1</span><span class="token punctuation">;</span>
+  <span class="token punctuation">.</span><span class="token punctuation">.</span><span class="token punctuation">.</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p>包的声明符会根据使用语言的不同影响生成的代码。</p>
+</div><div class="cl-preview-section"><ul>
+<li>对于C++，产生的类会被包装在C++的命名空间中，如上例中的<code>Open</code>会被封装在 <code>foo::bar</code>空间中； - 对于Java，包声明符会变为java的一个包，除非在.proto文件中提供了一个明确有<code>java_package</code>；</li>
+<li>对于 Python，这个包声明符是被忽略的，因为Python模块是按照其在文件系统中的位置进行组织的。</li>
+<li>对于Go，包可以被用做Go包名称，除非你显式的提供一个<code>option go_package</code>在你的.proto文件中。</li>
+<li>对于Ruby，生成的类可以被包装在内置的Ruby名称空间中，转换成Ruby所需的大小写样式 （首字母大写；如果第一个符号不是一个字母，则使用PB_前缀），例如<code>Open</code>会在<code>Foo::Bar</code>名称空间中。</li>
+<li>对于javaNano包会使用Java包，除非你在你的文件中显式的提供一个<code>option java_package</code>。</li>
+<li>对于C#包可以转换为<code>PascalCase</code>后作为名称空间，除非你在你的文件中显式的提供一个<code>option csharp_namespace</code>，例如，<code>Open</code>会在<code>Foo.Bar</code>名称空间中<br/>
+<a/></li>
+</ul>
+</div><div class="cl-preview-section"><h2 id="包及名称的解析">包及名称的解析</h2>
+</div><div class="cl-preview-section"><p>Protocol buffer语言中类型名称的解析与C++是一致的：首先从最内部开始查找，依次向外进行，每个包会被看作是其父类包的内部类。当然对于 （<code>foo.bar.Baz</code>）这样以“.”分隔的意味着是从最外围开始的。<br/>ProtocolBuffer编译器会解析.proto文件中定义的所有类型名。 对于不同语言的代码生成器会知道如何来指向每个具体的类型，即使它们使用了不同的规则。<br/>
+<a/></p>
+</div><div class="cl-preview-section"><h1 id="定义服务service">定义服务(Service)</h1>
+</div><div class="cl-preview-section"><p>如果想要将消息类型用在RPC(远程方法调用)系统中，可以在.proto文件中定义一个RPC服务接口，protocol buffer编译器将会根据所选择的不同语言生成服务接口代码及存根。如，想要定义一个RPC服务并具有一个方法，该方法能够接收 SearchRequest并返回一个SearchResponse，此时可以在.proto文件中进行如下定义：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf">service SearchService <span class="token punctuation">{</span>
+  rpc <span class="token function">Search</span> <span class="token punctuation">(</span>SearchRequest<span class="token punctuation">)</span> <span class="token function">returns</span> <span class="token punctuation">(</span>SearchResponse<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre>
+</div><div class="cl-preview-section"><p>最直观的使用protocol buffer的RPC系统是<a href="https://github.com/grpc/grpc-experiments">gRPC</a>一个由谷歌开发的语言和平台中的开源的PRC系统，gRPC在使用protocl buffer时非常有效，如果使用特殊的protocol buffer插件可以直接为您从.proto文件中产生相关的RPC代码。<br/>如果你不想使用gRPC，也可以使用protocol buffer用于自己的RPC实现，你可以从<a href="https://developers.google.com/protocol-buffers/docs/proto?hl=zh-cn#services">proto2语言指南中找到更多信息</a><br/>还有一些第三方开发的PRC实现使用Protocol Buffer。参考<a href="https://github.com/google/protobuf/blob/master/docs/third_party.md">第三方插件wiki</a>查看这些实现的列表。<br/>
+<a/></p>
+</div><div class="cl-preview-section"><h1 id="json-映射">JSON 映射</h1>
+</div><div class="cl-preview-section"><p>Proto3 支持JSON的编码规范，使他更容易在不同系统之间共享数据，在下表中逐个描述类型。<br/>如果JSON编码的数据丢失或者其本身就是<code>null</code>，这个数据会在解析成protocol buffer的时候被表示成默认值。如果一个字段在protocol buffer中表示为默认值，体会在转化成JSON的时候编码的时候忽略掉以节省空间。具体实现可以提供在JSON编码中可选的默认值。</p>
+</div><div class="cl-preview-section"><div class="table-wrapper"><table>
+<thead>
+<tr>
+<th>proto3</th>
+<th>JSON</th>
+<th>JSON示例</th>
+<th>注意</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>message</td>
+<td>object</td>
+<td>{“fBar”: v, “g”: null, …}</td>
+<td>产生JSON对象，消息字段名可以被映射成lowerCamelCase形式，并且成为JSON对象键，null被接受并成为对应字段的默认值</td>
+</tr>
+<tr>
+<td>enum</td>
+<td>string</td>
+<td>“FOO_BAR”</td>
+<td>枚举值的名字在proto文件中被指定</td>
+</tr>
+<tr>
+<td>map</td>
+<td>object</td>
+<td>{“k”: v, …}</td>
+<td>所有的键都被转换成string</td>
+</tr>
+<tr>
+<td>repeated V</td>
+<td>array</td>
+<td>[v, …]</td>
+<td>null被视为空列表</td>
+</tr>
+<tr>
+<td>bool</td>
+<td>true, false</td>
+<td>true, false</td>
+<td/>
+</tr>
+<tr>
+<td>string</td>
+<td>string</td>
+<td>“Hello World!”</td>
+<td/>
+</tr>
+<tr>
+<td>bytes</td>
+<td>base64 string</td>
+<td>“YWJjMTIzIT8kKiYoKSctPUB+”</td>
+<td/>
+</tr>
+<tr>
+<td>int32, fixed32, uint32</td>
+<td>number</td>
+<td>1, -10, 0</td>
+<td>JSON值会是一个十进制数，数值型或者string类型都会接受</td>
+</tr>
+<tr>
+<td>int64, fixed64, uint64</td>
+<td>string</td>
+<td>“1”, “-10”</td>
+<td>JSON值会是一个十进制数，数值型或者string类型都会接受</td>
+</tr>
+<tr>
+<td>float, double</td>
+<td>number</td>
+<td>1.1, -10.0, 0, “NaN”, “Infinity”</td>
+<td>JSON值会是一个数字或者一个指定的字符串如”NaN”,”infinity”或者”-Infinity”，数值型或者字符串都是可接受的，指数符号也可以接受</td>
+</tr>
+<tr>
+<td>Any</td>
+<td>object</td>
+<td>{“@type”: “url”, “f”: v, … }</td>
+<td>如果一个Any保留一个特上述的JSON映射，则它会转换成一个如下形式：<code>{"@type": xxx, "value": yyy}</code>否则，该值会被转换成一个JSON对象，<code>@type</code>字段会被插入所指定的确定的值</td>
+</tr>
+<tr>
+<td>Timestamp</td>
+<td>string</td>
+<td>“1972-01-01T10:00:20.021Z”</td>
+<td>使用RFC 339，其中生成的输出将始终是Z-归一化啊的，并且使用0，3，6或者9位小数</td>
+</tr>
+<tr>
+<td>Duration</td>
+<td>string</td>
+<td>“1.000340012s”, “1s”</td>
+<td>生成的输出总是0，3，6或者9位小数，具体依赖于所需要的精度，接受所有可以转换为纳秒级的精度</td>
+</tr>
+<tr>
+<td>Struct</td>
+<td>object</td>
+<td>{ … }</td>
+<td>任意的JSON对象，见struct.proto</td>
+</tr>
+<tr>
+<td>Wrapper types</td>
+<td>various types</td>
+<td>2, “2”, “foo”, true, “true”, null, 0, …</td>
+<td>包装器在JSON中的表示方式类似于基本类型，但是允许nulll，并且在转换的过程中保留null</td>
+</tr>
+<tr>
+<td>FieldMask</td>
+<td>string</td>
+<td>“f.fooBar,h”</td>
+<td>见fieldmask.proto</td>
+</tr>
+<tr>
+<td>ListValue</td>
+<td>array</td>
+<td>[foo, bar, …]</td>
+<td/>
+</tr>
+<tr>
+<td>Value</td>
+<td>value</td>
+<td/>
+<td>任意JSON值</td>
+</tr>
+<tr>
+<td>NullValue</td>
+<td>null</td>
+<td/>
+<td>JSON null</td>
+</tr>
+</tbody>
+</table>
+</div></div><div class="cl-preview-section"><p><a/></p>
+</div><div class="cl-preview-section"><h1 id="选项">选项</h1>
+</div><div class="cl-preview-section"><p>在定义.proto文件时能够标注一系列的options。Options并不改变整个文件声明的含义，但却能够影响特定环境下处理方式。完整的可用选项可以在google/protobuf/descriptor.proto找到。<br/>一些选项是文件级别的，意味着它可以作用于最外范围，不包含在任何消息内部、enum或服务定义中。一些选项是消息级别的，意味着它可以用在消息定义的内部。当然有些选项可以作用在域、enum类型、enum值、服务类型及服务方法中。到目前为止，并没有一种有效的选项能作用于所有的类型。<br/>如下就是一些常用的选择：</p>
+</div><div class="cl-preview-section"><ul>
+<li><code>java_package</code> (文件选项) :这个选项表明生成java类所在的包。如果在.proto文件中没有明确的声明java_package，就采用默认的包名。当然了，默认方式产生的 java包名并不是最好的方式，按照应用名称倒序方式进行排序的。如果不需要产生java代码，则该选项将不起任何作用。如：</li>
+</ul>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf">option java_package <span class="token operator">=</span> <span class="token string">"com.example.foo"</span><span class="token punctuation">;</span>
+</code></pre>
+</div><div class="cl-preview-section"><ul>
+<li><code>java_outer_classname</code> (文件选项): 该选项表明想要生成Java类的名称。如果在.proto文件中没有明确的java_outer_classname定义，生成的class名称将会根据.proto文件的名称采用驼峰式的命名方式进行生成。如（foo_bar.proto生成的java类名为FooBar.java）,如果不生成java代码，则该选项不起任何作用。如：</li>
+</ul>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf">option java_outer_classname <span class="token operator">=</span> <span class="token string">"Ponycopter"</span><span class="token punctuation">;</span>
+</code></pre>
+</div><div class="cl-preview-section"><ul>
+<li><code>optimize_for</code>(文件选项): 可以被设置为 SPEED, CODE_SIZE,或者LITE_RUNTIME。这些值将通过如下的方式影响C++及java代码的生成：
+<ul>
+<li><code>SPEED (default)</code>: protocol buffer编译器将通过在消息类型上执行序列化、语法分析及其他通用的操作。这种代码是最优的。</li>
+<li><code>CODE_SIZE</code>: protocol buffer编译器将会产生最少量的类，通过共享或基于反射的代码来实现序列化、语法分析及各种其它操作。采用该方式产生的代码将比SPEED要少得多， 但是操作要相对慢些。当然实现的类及其对外的API与SPEED模式都是一样的。这种方式经常用在一些包含大量的.proto文件而且并不盲目追求速度的 应用中。</li>
+<li><code>LITE_RUNTIME</code>: protocol buffer编译器依赖于运行时核心类库来生成代码（即采用libprotobuf-lite 替代libprotobuf）。这种核心类库由于忽略了一 些描述符及反射，要比全类库小得多。这种模式经常在移动手机平台应用多一些。编译器采用该模式产生的方法实现与SPEED模式不相上下，产生的类通过实现 MessageLite接口，但它仅仅是Messager接口的一个子集。</li>
+</ul>
+</li>
+</ul>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf">option optimize_for <span class="token operator">=</span> CODE_SIZE<span class="token punctuation">;</span>
+</code></pre>
+</div><div class="cl-preview-section"><ul>
+<li><code>cc_enable_arenas</code>(文件选项):对于C++产生的代码启用<a href="https://developers.google.com/protocol-buffers/docs/reference/arenas?hl=zh-cn">arena allocation</a></li>
+<li><code>objc_class_prefix</code>(文件选项):设置Objective-C类的前缀，添加到所有Objective-C从此.proto文件产生的类和枚举类型。没有默认值，所使用的前缀应该是苹果推荐的3-5个大写字符，注意2个字节的前缀是苹果所保留的。</li>
+<li><code>deprecated</code>(字段选项):如果设置为<code>true</code>则表示该字段已经被废弃，并且不应该在新的代码中使用。在大多数语言中没有实际的意义。在java中，这回变成<code>@Deprecated</code>注释，在未来，其他语言的代码生成器也许会在字标识符中产生废弃注释，废弃注释会在编译器尝试使用该字段时发出警告。如果字段没有被使用你也不希望有新用户使用它，尝试使用保留语句替换字段声明。</li>
+</ul>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf"><span class="token primitive symbol">int32</span> old_field <span class="token operator">=</span> <span class="token number">6</span> <span class="token punctuation">[</span>deprecated<span class="token operator">=</span><span class="token boolean">true</span><span class="token punctuation">]</span><span class="token punctuation">;</span>
+</code></pre>
+</div><div class="cl-preview-section"><p><a/></p>
+</div><div class="cl-preview-section"><h2 id="自定义选项">自定义选项</h2>
+</div><div class="cl-preview-section"><p>ProtocolBuffers允许自定义并使用选项。该功能应该属于一个高级特性，对于大部分人是用不到的。如果你的确希望创建自己的选项，请参看<a href="https://developers.google.com/protocol-buffers/docs/proto?hl=zh-cn#customoptions"> Proto2 Language Guide</a>。注意创建自定义选项使用了拓展，拓展只在proto3中可用。<br/>
+<a/></p>
+</div><div class="cl-preview-section"><h1 id="生成访问类">生成访问类</h1>
+</div><div class="cl-preview-section"><p>可以通过定义好的.proto文件来生成Java,Python,C++, Ruby, JavaNano, Objective-C,或者C# 代码，需要基于.proto文件运行protocol buffer编译器protoc。如果你没有安装编译器，下载<a href="https://developers.google.com/protocol-buffers/docs/downloads?hl=zh-cn">安装包</a>并遵照README安装。对于Go,你还需要安装一个特殊的代码生成器插件。你可以通过GitHub上的<a href="https://github.com/golang/protobuf/">protobuf库</a>找到安装过程<br/>通过如下方式调用protocol编译器：</p>
+</div><div class="cl-preview-section"><pre class=" language-protobuf"><code class="prism  language-protobuf">protoc <span class="token operator">--</span>proto_path<span class="token operator">=</span>IMPORT_PATH <span class="token operator">--</span>cpp_out<span class="token operator">=</span>DST_DIR <span class="token operator">--</span>java_out<span class="token operator">=</span>DST_DIR <span class="token operator">--</span>python_out<span class="token operator">=</span>DST_DIR <span class="token operator">--</span>go_out<span class="token operator">=</span>DST_DIR <span class="token operator">--</span>ruby_out<span class="token operator">=</span>DST_DIR <span class="token operator">--</span>javanano_out<span class="token operator">=</span>DST_DIR <span class="token operator">--</span>objc_out<span class="token operator">=</span>DST_DIR <span class="token operator">--</span>csharp_out<span class="token operator">=</span>DST_DIR path<span class="token operator">/</span>to<span class="token operator">/</span>file<span class="token punctuation">.</span>proto• <span class="token number">1</span>
+</code></pre>
+</div><div class="cl-preview-section"><ul>
+<li><code>IMPORT_PATH</code>声明了一个.proto文件所在的解析import具体目录。如果忽略该值，则使用当前目录。如果有多个目录则可以多次调用<code>--proto_path</code>，它们将会顺序的被访问并执行导入。<code>-I=IMPORT_PATH</code>是<code>--proto_path</code>的简化形式。</li>
+<li>当然也可以提供一个或多个输出路径：
+<ul>
+<li><code>--cpp_out</code> 在目标目录DST_DIR中产生C++代码，可以在<a href="https://developers.google.com/protocol-buffers/docs/reference/cpp-generated?hl=zh-cn">C++代码生成参考</a>中查看更多。</li>
+<li><code>--java_out</code> 在目标目录DST_DIR中产生Java代码，可以在 <a href="https://developers.google.com/protocol-buffers/docs/reference/java-generated?hl=zh-cn">Java代码生成参考</a>中查看更多。</li>
+<li><code>--python_out</code> 在目标目录 DST_DIR 中产生Python代码，可以在<a href="https://developers.google.com/protocol-buffers/docs/reference/python-generated?hl=zh-cn">Python代码生成参考</a>中查看更多。</li>
+<li><code>--go_out</code> 在目标目录 DST_DIR 中产生Go代码，可以在<a href="https://developers.google.com/protocol-buffers/docs/reference/go-generated?hl=zh-cn">GO代码生成参考</a>中查看更多。</li>
+<li><code>--ruby_out</code>在目标目录 DST_DIR 中产生Go代码，参考正在制作中。</li>
+<li><code>--javanano_out</code>在目标目录DST_DIR中生成JavaNano，JavaNano代码生成器有一系列的选项用于定制自定义生成器的输出：你可以通过生成器的<a href="https://github.com/google/protobuf/tree/master/javanano">README</a>查找更多信息，JavaNano参考正在制作中。</li>
+<li><code>--objc_out</code>在目标目录DST_DIR中产生Object代码，可以在<a href="https://developers.google.com/protocol-buffers/docs/reference/objective-c-generated?hl=zh-cn">Objective-C代码生成参考</a>中查看更多。</li>
+<li><code>--csharp_out</code>在目标目录DST_DIR中产生Object代码，可以在<a href="https://developers.google.com/protocol-buffers/docs/reference/csharp-generated?hl=zh-cn">C#代码生成参考</a>中查看更多。</li>
+<li><code>--php_out</code>在目标目录DST_DIR中产生Object代码，可以在<a href="https://developers.google.com/protocol-buffers/docs/reference/php-generated?hl=zh-cn">PHP代码生成参考</a>中查看更多。</li>
+</ul>
+</li>
+</ul>
+</div><div class="cl-preview-section"><p>作为一个方便的拓展，如果DST_DIR以.zip或者.jar结尾，编译器会将输出写到一个ZIP格式文件或者符合JAR标准的.jar文件中。注意如果输出已经存在则会被覆盖，编译器还没有智能到可以追加文件。<br/>- 你必须提议一个或多个.proto文件作为输入，多个.proto文件可以只指定一次。虽然文件路径是相对于当前目录的，每个文件必须位于其IMPORT_PATH下，以便每个文件可以确定其规范的名称。</p>
+</div></div> </div></div></div></div></div></div></body></html>
